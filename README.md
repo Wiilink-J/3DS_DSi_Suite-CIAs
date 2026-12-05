@@ -18,5 +18,4 @@ Companion asset repository for **DSi2CIA Downloader**, hosting `.cia` packages o
 
 ## Usage Notes (Nintendo 3DS)
 * **Region Free with Luma3DS:** Luma3DS bypasses region locking, allowing titles from any region (`EUR`, `USA`, `JPN`, `AUS`) to run on your console.
-* **40-Title DSiWare Limit:** Nintendo 3DS firmware supports up to **40** installed DSiWare/DSi titles at the same time.
-* **Installation:** Download `.cia` files directly or scan their release QR codes via **FBI** (`Remote Install -> QR Code`).
+* **Installation:** Download `.cia` files directly or use the DSi2CIA Downloader app and scan their release QR codes via **FBI** (`Remote Install -> QR Code`) or **3DS DL** (` Scan QR Code`).
